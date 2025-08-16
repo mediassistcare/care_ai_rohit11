@@ -1,0 +1,757 @@
+{
+  "session_info": {
+    "session_id": "6c4b93c4-1435-42a4-9831-abf7346b76a5",
+    "created_at": "2025-08-16T20:10:57.111052",
+    "last_updated": "2025-08-16T20:24:23.448356",
+    "highest_step_completed": 6
+  },
+  "step1": {
+    "step_name": "Case Category Selection",
+    "form_data": {
+      "case_category": "illness"
+    },
+    "ai_generated_data": {},
+    "files_uploaded": {},
+    "timestamp": "2025-08-16T20:10:57.112590",
+    "data_source": "user_input",
+    "step_completed": true
+  },
+  "step2": {
+    "step_name": "Patient Registration",
+    "form_data": {
+      "full_name": "Savani Monika Digneshbhai",
+      "date_of_birth": "1995-04-04",
+      "gender": "female",
+      "address": "227/228, Krushna Nagar, Cowsway Road, Near Multi-Purpoj Hall, Katargam, Surat City, Surat, Gujarat - 395004",
+      "language": "english",
+      "occupation": "farmer",
+      "marital_status": "single",
+      "education_level": "primary",
+      "employment_status": "employed",
+      "economic_status": "lower",
+      "income_source": "employment",
+      "diabetes": "no",
+      "hypertension": "no",
+      "asthma": "no",
+      "heart_disease": "no",
+      "family_history": "none",
+      "calculated_age": "30",
+      "lab_reports": "yes",
+      "medical_images": "yes",
+      "signaling_reports": "yes",
+      "emr_existing": "yes",
+      "currently_pregnant": "no",
+      "recent_childbirth": "no"
+    },
+    "ai_generated_data": {
+      "aadhaar_extraction": {
+        "aadhaar_number": "2888 6761 6316",
+        "address": "227/228, Krushna Nagar, Cowsway Road, Near Multi-Purpoj Hall, Katargam, Surat City, Surat, Gujarat - 395004",
+        "date_of_birth": "04/04/1995",
+        "extracted_from": "both sides",
+        "extraction_confidence": "high",
+        "full_name": "Savani Monika Digneshbhai",
+        "gender": "Female"
+      }
+    },
+    "files_uploaded": {
+      "aadhar_combined": {
+        "filename": "aadhaar.jpg",
+        "upload_timestamp": "2025-08-16T20:12:31.430386",
+        "field_name": "aadhar_combined",
+        "content_type": "image/jpeg"
+      }
+    },
+    "timestamp": "2025-08-16T20:12:31.452528",
+    "data_source": "user_input_and_extraction",
+    "step_completed": true
+  },
+  "step3": {
+    "step_name": "Vital Signs & Medical Photos",
+    "form_data": {
+      "temperature": "103",
+      "temperature_unit": "fahrenheit",
+      "pulse_rate": "90",
+      "respiratory_rate": "16",
+      "systolic_bp": "120",
+      "diastolic_bp": "80",
+      "oxygen_saturation": "80",
+      "bmi": "21",
+      "blood_glucose": "300",
+      "glucose_timing": "random",
+      "lung_congestion": "mild",
+      "water_in_lungs": "none",
+      "ecg_available": "no"
+    },
+    "ai_generated_data": {},
+    "files_uploaded": {},
+    "timestamp": "2025-08-16T20:14:09.811482",
+    "data_source": "user_input_and_analysis",
+    "step_completed": true
+  },
+  "step4": {
+    "step_name": "Medical Records & Contact Information",
+    "form_data": {},
+    "ai_generated_data": {
+      "generated_questions": "[{\"abnormal_finding\":\"Body Temperature: 103.0 \u00b0F (Normal: 97.0-99.0 \u00b0F)\",\"medical_concern\":\"hyperthermia\",\"priority\":\"critical\",\"question\":\"Your body temperature is 103.0 \u00b0F, which is significantly elevated. Have you experienced any chills, sweating, or other signs of fever? When did this fever start?\"},{\"abnormal_finding\":\"Oxygen Saturation: 80.0 % (Normal: 95-100 %)\",\"medical_concern\":\"hypoxemia\",\"priority\":\"critical\",\"question\":\"Your oxygen saturation is 80%, which is critically low. Are you experiencing any shortness of breath, chest pain, or confusion? How long have you noticed these symptoms?\"},{\"abnormal_finding\":\"Blood Glucose: 300.0 mg/dL (Normal: 70-140 mg/dL)\",\"medical_concern\":\"hyperglycemia\",\"priority\":\"critical\",\"question\":\"Your blood glucose level is 300 mg/dL, which is elevated. Have you noticed increased thirst, frequent urination, or fatigue? When did you last have a normal blood glucose reading?\"},{\"abnormal_finding\":\"Lung congestion: mild\",\"medical_concern\":\"respiratory congestion\",\"priority\":\"concerning\",\"question\":\"There is mild lung congestion noted. Are you experiencing any cough, wheezing, or difficulty breathing? Have you had any recent respiratory infections or allergies?\"}]",
+      "followup_answers": {
+        "0": {
+          "answer": "yes",
+          "answered_at": "2025-08-16T20:18:08.978926"
+        },
+        "1": {
+          "answer": "yes",
+          "answered_at": "2025-08-16T20:18:08.978926"
+        },
+        "2": {
+          "answer": "yes all of them",
+          "answered_at": "2025-08-16T20:18:08.978926"
+        },
+        "3": {
+          "answer": "no",
+          "answered_at": "2025-08-16T20:18:08.978926"
+        }
+      }
+    },
+    "files_uploaded": {},
+    "timestamp": "2025-08-16T20:18:08.982388",
+    "data_source": "user_input_and_analysis",
+    "step_completed": true
+  },
+  "step5": {
+    "step_name": "Complaints & Symptoms",
+    "form_data": {
+      "complaint_text": "not feeling well, fatigued, frequent urination, blurred vision"
+    },
+    "ai_generated_data": {
+      "symptom_insights": {
+        "key_insights": [
+          "The symptoms and findings suggest a possible acute metabolic or respiratory issue.",
+          "The elevated blood glucose and low oxygen saturation are particularly concerning.",
+          "Immediate medical evaluation is necessary to prevent complications."
+        ],
+        "medical_labels": [
+          {
+            "category": "symptom",
+            "confidence": 90,
+            "description": "A feeling of tiredness or exhaustion that is not relieved by rest.",
+            "label": "Fatigue",
+            "severity": "moderate"
+          },
+          {
+            "category": "symptom",
+            "confidence": 85,
+            "description": "Increased frequency of urination.",
+            "label": "Polyuria",
+            "severity": "moderate"
+          },
+          {
+            "category": "symptom",
+            "confidence": 85,
+            "description": "Loss of sharpness of vision and inability to see fine details.",
+            "label": "Blurred vision",
+            "severity": "moderate"
+          },
+          {
+            "category": "finding",
+            "confidence": 95,
+            "description": "Elevated blood glucose levels, potentially indicative of diabetes.",
+            "label": "Hyperglycemia",
+            "severity": "severe"
+          },
+          {
+            "category": "finding",
+            "confidence": 90,
+            "description": "Low oxygen saturation in the blood.",
+            "label": "Hypoxemia",
+            "severity": "severe"
+          },
+          {
+            "category": "symptom",
+            "confidence": 90,
+            "description": "Elevated body temperature, often due to infection or inflammation.",
+            "label": "Fever",
+            "severity": "moderate"
+          }
+        ],
+        "symptom_summary": {
+          "affected_systems": [
+            "Endocrine",
+            "Respiratory",
+            "Visual"
+          ],
+          "duration_significance": "Acute presentation with potentially rapid progression",
+          "next_steps": "Immediate medical evaluation, consider checking for diabetic ketoacidosis, and assess oxygenation status.",
+          "primary_concern": "Hyperglycemia with potential diabetic complications"
+        },
+        "urgency_assessment": {
+          "immediate_concerns": [
+            "Severe hyperglycemia",
+            "Low oxygen saturation",
+            "Potential diabetic ketoacidosis"
+          ],
+          "level": "critical",
+          "reasoning": "The combination of hyperglycemia, hypoxemia, and fever suggests a potentially serious condition requiring immediate medical evaluation."
+        }
+      },
+      "insights_generated_at": "2025-08-16T20:22:50.182832"
+    },
+    "files_uploaded": {},
+    "timestamp": "2025-08-16T20:22:50.188371",
+    "data_source": "user_input_and_ai_analysis",
+    "step_completed": true
+  },
+  "step6": {
+    "step_name": "Analysis & Diagnosis",
+    "form_data": {
+      "question_responses_completed": true,
+      "questions_answered": 12,
+      "questions_generated": 12
+    },
+    "ai_generated_data": {
+      "question_responses": {
+        "0": {
+          "question": "When did you first notice feeling unusually tired?",
+          "category": "onset",
+          "answer_value": "Weeks ago",
+          "timestamp": "2025-08-16T14:53:13.489Z"
+        },
+        "1": {
+          "question": "How would you describe your level of tiredness throughout the day?",
+          "category": "characteristics",
+          "answer_value": "Mild",
+          "timestamp": "2025-08-16T14:53:18.026Z"
+        },
+        "2": {
+          "question": "How often do you feel the need to urinate?",
+          "category": "frequency",
+          "answer_value": "Every 2-3 hours",
+          "timestamp": "2025-08-16T14:53:22.477Z"
+        },
+        "3": {
+          "question": "What makes your blurred vision worse?",
+          "category": "aggravating",
+          "answer_value": "Bright lights",
+          "timestamp": "2025-08-16T14:53:26.945Z"
+        },
+        "4": {
+          "question": "Have you noticed any changes in your vision recently?",
+          "category": "onset",
+          "answer_value": "Yes, gradually",
+          "timestamp": "2025-08-16T14:53:32.148Z"
+        },
+        "5": {
+          "question": "Do you feel more thirsty than usual?",
+          "category": "characteristics",
+          "answer_value": "Yes, a bit more",
+          "timestamp": "2025-08-16T14:53:36.766Z"
+        },
+        "6": {
+          "question": "When do you feel most short of breath?",
+          "category": "aggravating",
+          "answer_value": "During exercise",
+          "timestamp": "2025-08-16T14:53:44.285Z"
+        },
+        "7": {
+          "question": "What relieves your tiredness, if anything?",
+          "category": "relieving",
+          "answer_value": "Resting",
+          "timestamp": "2025-08-16T14:53:50.750Z"
+        },
+        "8": {
+          "question": "How high does your fever get when you measure it?",
+          "category": "severity",
+          "answer_value": "101-102\u00b0F (38.5-39\u00b0C)",
+          "timestamp": "2025-08-16T14:53:58.172Z"
+        },
+        "9": {
+          "question": "Have you experienced chills or sweating with your fever?",
+          "category": "characteristics",
+          "answer_value": "Just sweating",
+          "timestamp": "2025-08-16T14:54:06.147Z"
+        },
+        "10": {
+          "question": "What makes your breathing feel better?",
+          "category": "relieving",
+          "answer_value": "Resting",
+          "timestamp": "2025-08-16T14:54:11.821Z"
+        },
+        "11": {
+          "question": "How often do you experience blurred vision?",
+          "category": "frequency",
+          "answer_value": "Several times a day",
+          "timestamp": "2025-08-16T14:54:19.341Z"
+        }
+      },
+      "original_questions": [
+        {
+          "category": "onset",
+          "options": [
+            "Days ago",
+            "Weeks ago",
+            "Months ago",
+            "Years ago",
+            "I'm not sure"
+          ],
+          "question": "When did you first notice feeling unusually tired?",
+          "relevance": "Understanding the onset of fatigue helps identify potential triggers or underlying conditions.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "characteristics",
+          "options": [
+            "Mild",
+            "Moderate",
+            "Severe",
+            "Varies",
+            "I'm not sure"
+          ],
+          "question": "How would you describe your level of tiredness throughout the day?",
+          "relevance": "Characterizing fatigue helps assess its impact on daily functioning and potential underlying causes.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "frequency",
+          "options": [
+            "Every hour or less",
+            "Every 2-3 hours",
+            "Every 4-5 hours",
+            "Less often",
+            "I'm not sure"
+          ],
+          "question": "How often do you feel the need to urinate?",
+          "relevance": "Frequent urination can indicate issues like high blood sugar or a urinary tract problem.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "aggravating",
+          "options": [
+            "Straining eyes",
+            "Bright lights",
+            "Reading",
+            "Nothing specific",
+            "I'm not sure"
+          ],
+          "question": "What makes your blurred vision worse?",
+          "relevance": "Identifying triggers for blurred vision can help manage the symptom and uncover underlying causes.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "onset",
+          "options": [
+            "Yes, suddenly",
+            "Yes, gradually",
+            "No changes",
+            "Not sure",
+            "I'm not sure"
+          ],
+          "question": "Have you noticed any changes in your vision recently?",
+          "relevance": "Sudden changes in vision can indicate serious conditions such as high blood sugar.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "characteristics",
+          "options": [
+            "Yes, much more",
+            "Yes, a bit more",
+            "No change",
+            "Less thirsty",
+            "I'm not sure"
+          ],
+          "question": "Do you feel more thirsty than usual?",
+          "relevance": "Increased thirst is a common symptom of high blood sugar and helps in diagnosing diabetes.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "aggravating",
+          "options": [
+            "During exercise",
+            "At rest",
+            "While lying down",
+            "Randomly",
+            "I'm not sure"
+          ],
+          "question": "When do you feel most short of breath?",
+          "relevance": "Identifying when breathing issues occur helps determine if hypoxemia is related to activity levels or other factors.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "relieving",
+          "options": [
+            "Resting",
+            "Sleeping",
+            "Eating",
+            "Nothing helps",
+            "I'm not sure"
+          ],
+          "question": "What relieves your tiredness, if anything?",
+          "relevance": "Finding what relieves fatigue can aid in managing symptoms and understanding its underlying cause.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "severity",
+          "options": [
+            "Below 100\u00b0F (38\u00b0C)",
+            "100-101\u00b0F (38-38.5\u00b0C)",
+            "101-102\u00b0F (38.5-39\u00b0C)",
+            "Above 102\u00b0F (39\u00b0C)",
+            "I'm not sure"
+          ],
+          "question": "How high does your fever get when you measure it?",
+          "relevance": "The severity of a fever can indicate the seriousness of an infection or inflammation.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "characteristics",
+          "options": [
+            "Yes, both",
+            "Just chills",
+            "Just sweating",
+            "Neither",
+            "I'm not sure"
+          ],
+          "question": "Have you experienced chills or sweating with your fever?",
+          "relevance": "Chills and sweating patterns can provide clues about the nature of the fever and its cause.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "relieving",
+          "options": [
+            "Sitting up",
+            "Using a fan",
+            "Resting",
+            "Nothing helps",
+            "I'm not sure"
+          ],
+          "question": "What makes your breathing feel better?",
+          "relevance": "Understanding what alleviates breathing problems helps manage hypoxemia and improve comfort.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "frequency",
+          "options": [
+            "Constantly",
+            "Several times a day",
+            "Occasionally",
+            "Rarely",
+            "I'm not sure"
+          ],
+          "question": "How often do you experience blurred vision?",
+          "relevance": "The frequency of blurred vision helps assess its impact and possible links to other symptoms like high blood sugar.",
+          "type": "multiple_choice"
+        }
+      ],
+      "analysis_metadata": {
+        "total_questions_generated": 12,
+        "questions_answered": 12,
+        "completion_timestamp": "2025-08-16T14:54:23.433Z"
+      },
+      "total_questions_generated": 12,
+      "total_questions_answered": 12,
+      "completion_rate": 1.0,
+      "completed_at": "2025-08-16T20:24:23.439636",
+      "session_data": {
+        "questions_generated_from": {
+          "step3_vitals": true,
+          "step4_followups": true,
+          "step5_symptoms": true
+        },
+        "priority_distribution": {
+          "step5_priority": 0.8,
+          "step3_step4_priority": 0.2
+        }
+      },
+      "organized_qa_pairs": [
+        {
+          "question_index": 0,
+          "question_text": "When did you first notice feeling unusually tired?",
+          "question_category": "onset",
+          "answer": "Weeks ago",
+          "answered_at": "2025-08-16T14:53:13.489Z",
+          "original_question_data": {
+            "category": "onset",
+            "options": [
+              "Days ago",
+              "Weeks ago",
+              "Months ago",
+              "Years ago",
+              "I'm not sure"
+            ],
+            "question": "When did you first notice feeling unusually tired?",
+            "relevance": "Understanding the onset of fatigue helps identify potential triggers or underlying conditions.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 1,
+          "question_text": "How would you describe your level of tiredness throughout the day?",
+          "question_category": "characteristics",
+          "answer": "Mild",
+          "answered_at": "2025-08-16T14:53:18.026Z",
+          "original_question_data": {
+            "category": "characteristics",
+            "options": [
+              "Mild",
+              "Moderate",
+              "Severe",
+              "Varies",
+              "I'm not sure"
+            ],
+            "question": "How would you describe your level of tiredness throughout the day?",
+            "relevance": "Characterizing fatigue helps assess its impact on daily functioning and potential underlying causes.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 2,
+          "question_text": "How often do you feel the need to urinate?",
+          "question_category": "frequency",
+          "answer": "Every 2-3 hours",
+          "answered_at": "2025-08-16T14:53:22.477Z",
+          "original_question_data": {
+            "category": "frequency",
+            "options": [
+              "Every hour or less",
+              "Every 2-3 hours",
+              "Every 4-5 hours",
+              "Less often",
+              "I'm not sure"
+            ],
+            "question": "How often do you feel the need to urinate?",
+            "relevance": "Frequent urination can indicate issues like high blood sugar or a urinary tract problem.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 3,
+          "question_text": "What makes your blurred vision worse?",
+          "question_category": "aggravating",
+          "answer": "Bright lights",
+          "answered_at": "2025-08-16T14:53:26.945Z",
+          "original_question_data": {
+            "category": "aggravating",
+            "options": [
+              "Straining eyes",
+              "Bright lights",
+              "Reading",
+              "Nothing specific",
+              "I'm not sure"
+            ],
+            "question": "What makes your blurred vision worse?",
+            "relevance": "Identifying triggers for blurred vision can help manage the symptom and uncover underlying causes.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 4,
+          "question_text": "Have you noticed any changes in your vision recently?",
+          "question_category": "onset",
+          "answer": "Yes, gradually",
+          "answered_at": "2025-08-16T14:53:32.148Z",
+          "original_question_data": {
+            "category": "onset",
+            "options": [
+              "Yes, suddenly",
+              "Yes, gradually",
+              "No changes",
+              "Not sure",
+              "I'm not sure"
+            ],
+            "question": "Have you noticed any changes in your vision recently?",
+            "relevance": "Sudden changes in vision can indicate serious conditions such as high blood sugar.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 5,
+          "question_text": "Do you feel more thirsty than usual?",
+          "question_category": "characteristics",
+          "answer": "Yes, a bit more",
+          "answered_at": "2025-08-16T14:53:36.766Z",
+          "original_question_data": {
+            "category": "characteristics",
+            "options": [
+              "Yes, much more",
+              "Yes, a bit more",
+              "No change",
+              "Less thirsty",
+              "I'm not sure"
+            ],
+            "question": "Do you feel more thirsty than usual?",
+            "relevance": "Increased thirst is a common symptom of high blood sugar and helps in diagnosing diabetes.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 6,
+          "question_text": "When do you feel most short of breath?",
+          "question_category": "aggravating",
+          "answer": "During exercise",
+          "answered_at": "2025-08-16T14:53:44.285Z",
+          "original_question_data": {
+            "category": "aggravating",
+            "options": [
+              "During exercise",
+              "At rest",
+              "While lying down",
+              "Randomly",
+              "I'm not sure"
+            ],
+            "question": "When do you feel most short of breath?",
+            "relevance": "Identifying when breathing issues occur helps determine if hypoxemia is related to activity levels or other factors.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 7,
+          "question_text": "What relieves your tiredness, if anything?",
+          "question_category": "relieving",
+          "answer": "Resting",
+          "answered_at": "2025-08-16T14:53:50.750Z",
+          "original_question_data": {
+            "category": "relieving",
+            "options": [
+              "Resting",
+              "Sleeping",
+              "Eating",
+              "Nothing helps",
+              "I'm not sure"
+            ],
+            "question": "What relieves your tiredness, if anything?",
+            "relevance": "Finding what relieves fatigue can aid in managing symptoms and understanding its underlying cause.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 8,
+          "question_text": "How high does your fever get when you measure it?",
+          "question_category": "severity",
+          "answer": "101-102\u00b0F (38.5-39\u00b0C)",
+          "answered_at": "2025-08-16T14:53:58.172Z",
+          "original_question_data": {
+            "category": "severity",
+            "options": [
+              "Below 100\u00b0F (38\u00b0C)",
+              "100-101\u00b0F (38-38.5\u00b0C)",
+              "101-102\u00b0F (38.5-39\u00b0C)",
+              "Above 102\u00b0F (39\u00b0C)",
+              "I'm not sure"
+            ],
+            "question": "How high does your fever get when you measure it?",
+            "relevance": "The severity of a fever can indicate the seriousness of an infection or inflammation.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 9,
+          "question_text": "Have you experienced chills or sweating with your fever?",
+          "question_category": "characteristics",
+          "answer": "Just sweating",
+          "answered_at": "2025-08-16T14:54:06.147Z",
+          "original_question_data": {
+            "category": "characteristics",
+            "options": [
+              "Yes, both",
+              "Just chills",
+              "Just sweating",
+              "Neither",
+              "I'm not sure"
+            ],
+            "question": "Have you experienced chills or sweating with your fever?",
+            "relevance": "Chills and sweating patterns can provide clues about the nature of the fever and its cause.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 10,
+          "question_text": "What makes your breathing feel better?",
+          "question_category": "relieving",
+          "answer": "Resting",
+          "answered_at": "2025-08-16T14:54:11.821Z",
+          "original_question_data": {
+            "category": "relieving",
+            "options": [
+              "Sitting up",
+              "Using a fan",
+              "Resting",
+              "Nothing helps",
+              "I'm not sure"
+            ],
+            "question": "What makes your breathing feel better?",
+            "relevance": "Understanding what alleviates breathing problems helps manage hypoxemia and improve comfort.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 11,
+          "question_text": "How often do you experience blurred vision?",
+          "question_category": "frequency",
+          "answer": "Several times a day",
+          "answered_at": "2025-08-16T14:54:19.341Z",
+          "original_question_data": {
+            "category": "frequency",
+            "options": [
+              "Constantly",
+              "Several times a day",
+              "Occasionally",
+              "Rarely",
+              "I'm not sure"
+            ],
+            "question": "How often do you experience blurred vision?",
+            "relevance": "The frequency of blurred vision helps assess its impact and possible links to other symptoms like high blood sugar.",
+            "type": "multiple_choice"
+          }
+        }
+      ]
+    },
+    "files_uploaded": {},
+    "timestamp": "2025-08-16T20:24:23.448356",
+    "data_source": "ai_analysis",
+    "step_completed": true
+  },
+  "step_completion_status": {
+    "step1": {
+      "completed": true,
+      "timestamp": "2025-08-16T20:10:57.112590",
+      "form_fields_count": 1,
+      "ai_fields_count": 0,
+      "files_count": 0
+    },
+    "step2": {
+      "completed": true,
+      "timestamp": "2025-08-16T20:12:31.452528",
+      "form_fields_count": 23,
+      "ai_fields_count": 1,
+      "files_count": 1
+    },
+    "step3": {
+      "completed": true,
+      "timestamp": "2025-08-16T20:14:09.811482",
+      "form_fields_count": 13,
+      "ai_fields_count": 0,
+      "files_count": 0
+    },
+    "step4": {
+      "completed": true,
+      "timestamp": "2025-08-16T20:18:08.982388",
+      "form_fields_count": 0,
+      "ai_fields_count": 2,
+      "files_count": 0
+    },
+    "step5": {
+      "completed": true,
+      "timestamp": "2025-08-16T20:22:50.188371",
+      "form_fields_count": 1,
+      "ai_fields_count": 2,
+      "files_count": 0
+    },
+    "step6": {
+      "completed": true,
+      "timestamp": "2025-08-16T20:24:23.448356",
+      "form_fields_count": 3,
+      "ai_fields_count": 9,
+      "files_count": 0
+    }
+  },
+  "step_completed": 6
+}
